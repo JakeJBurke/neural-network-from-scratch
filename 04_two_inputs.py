@@ -16,6 +16,6 @@ for step in range(3000):
     print(step, weight1, weight2, bias)
 
 miles = float(input("Ride Distance? "))
-minutes = float(input("Ride Period?"))
+minutes = float(input("Ride Period? "))
 print("Total", neuron(miles, minutes))
    
